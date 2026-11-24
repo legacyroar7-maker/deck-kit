@@ -17,8 +17,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 10. [Pitch deck numbers slide: which 4 to 6 numbers to show and how to label them](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)
 11. [Team slide that builds trust: what to show for each person](#11-team-slide-that-builds-trust-what-to-show-for-each-person)
 12. [Google Slides vs PowerPoint: 10 tasks side by side](#12-google-slides-vs-powerpoint-10-tasks-side-by-side)
+13. [Problem and solution slides: one headline and 3 proof points each](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)
 
-More guides are coming soon: how to write problem and solution slides and a market size slide.
+More guides are coming soon: a market size slide and agenda and section divider slides.
 
 ---
 
@@ -1184,6 +1185,196 @@ Made-up company Tidepost built its deck in Google Slides. The investor asks for 
 - **Mixing 16:9 and 4:3** in one deck or between files. It leaves black bars or squashed slides.
 
 Both apps can make a clear, professional deck. The app does not decide if a pitch works; the story and the numbers do.
+
+---
+
+## 13. Problem and solution slides: one headline and 3 proof points each
+
+These two slides decide if people keep reading. The problem slide should make the reader think "yes, that pain is real". The solution slide should show how you remove that exact pain. Most decks lose people here with a vague problem ("booking is broken") and a long feature list.
+
+The rule: **each slide gets one headline that says the point and 3 short proof points under it. Each solution point answers one problem point, in the same order.**
+
+They are usually slides 2 and 3 (see [section 1](#1-the-10-slide-investor-deck-outline)). The same pair works in a sales deck: the buyer's problem, then your fix.
+
+### The problem slide: 1 headline + 3 proof points
+| Part | What to write | Example (Tidepost demo) |
+|---|---|---|
+| **Headline** | Who has the pain + what the pain is, in one sentence of 8 to 15 words | Small boat tour operators miss bookings because they only take them by phone |
+| **Proof point 1** | The pain in numbers: lost time, money or customers, with a source and date | [X]% of booking calls come after 6 pm, when no one answers ([source], [date]) |
+| **Proof point 2** | A second pain the same customer has, or a short real quote from a customer interview | Paper diaries lead to double bookings in busy weeks |
+| **Proof point 3** | How they handle it today and why that falls short | Big booking sites take [X]% per booking and are slow to set up for one boat |
+
+Proof point formula:
+```
+[fact about the pain]                    + [number or real quote]      + [source, date]
+Booking calls after 6 pm go unanswered     [X]% of all calls             [source], [date]
+```
+
+5 rules for the problem slide:
+1. **One customer, not "everyone".** "Small boat tour operators" beats "the travel industry".
+2. **Use the customer's words.** Test: would a customer say this sentence out loud? If not, rewrite it.
+3. **Back the pain with proof you can show.** A number with a source and date, or a real quote you have permission to use. Never invent one. No number yet? Write what you saw: "[X] of [Y] operators we interviewed take bookings only by phone".
+4. **Show today's fix.** If no one tries to solve the pain today, readers ask if it is real.
+5. **No product on this slide.** Do not name your solution yet. Let the pain land first.
+
+### The solution slide: 1 headline + 3 proof points
+| Part | What to write | Example (Tidepost demo) |
+|---|---|---|
+| **Headline** | What you offer + the main result for the customer, in one sentence | Tidepost lets customers book and pay for a boat tour in 2 minutes, day or night |
+| **Answer to point 1** | What changes for the customer, then how in a few words | Bookings come in after hours: customers book and pay online 24/7 |
+| **Answer to point 2** | Same: result first, then how | No more double bookings: one live calendar per boat, a slot closes once booked |
+| **Answer to point 3** | Same, and add proof if you have it (pilot result with date) | Simple to start: flat monthly price, set up in [X] minutes ([pilot], [date]) |
+
+Proof point formula:
+```
+[what changes for the customer]   + [how, in 5 to 8 words]                  + [proof, if you have it]
+No more double bookings             one live calendar per boat                 [X] pilot operators, [month year]
+```
+
+5 rules for the solution slide:
+1. **Result first, feature second.** "No more double bookings" before "live calendar".
+2. **Answer the problem in the same order.** Point 1 answers point 1, and so on.
+3. **3 points, not 10.** Every other feature goes on the product slide or in the appendix.
+4. **Plain words.** Cut "AI-powered", "next-generation", "all-in-one platform". Say what it does.
+5. **Only proof you can show.** Pilot results need a number and a date. No pilots yet? Leave proof out rather than guess.
+
+### The mirror test
+Put both slides side by side and draw a line from each problem point to a solution point.
+```
+PROBLEM                                      SOLUTION
+1. Calls after 6 pm go unanswered         -> 1. Customers book and pay online 24/7
+2. Paper diaries cause double bookings    -> 2. One live calendar per boat
+3. Big sites cost a lot, slow to set up   -> 3. Flat monthly price, set up in [X] minutes
+```
+A problem point with no answer? Cut it or fix your solution story. A solution point with no problem? Move it to the product slide.
+
+### Layout rules
+- **Same layout on both slides:** headline at the top, 3 points in 3 columns or 3 rows, same order and same position. The eye can then compare point 1 with point 1.
+- **Points at 20 to 24 pt**, headline 28 to 40 pt, nothing smaller than 14 pt except the source line.
+- **Number the points (1, 2, 3)** in small circles on both slides so the match is easy to see.
+- **One picture at most per slide:** the pain on the problem slide (a ringing phone, a paper diary), one screenshot on the solution slide. The full walk-through goes on the product slide.
+- **Source line** at the bottom of the problem slide, 10 to 12 pt: where each number comes from and when.
+
+### 3 before and after examples
+Made-up company Tidepost (a booking app for small boat tour operators). Fill the [brackets] with your own real facts.
+
+**Example 1: a problem that is too big and vague**
+
+Before:
+```
+PROBLEM
+The tourism industry is broken. Booking is hard, customers are frustrated
+and businesses are losing money every day.
+```
+What is wrong: no clear customer, no number, no source. "The tourism industry" is far too wide to check or believe.
+
+After:
+```
+HEADLINE: Small boat tour operators miss bookings because they only take them by phone
+
+1. [X]% of booking calls come after 6 pm, when no one answers
+2. Paper diaries lead to double bookings in busy weeks
+3. Big booking sites take [X]% per booking and are slow to set up for one boat
+
+Source: [X] operator interviews, [month year]; call logs from [X] pilot operators, [month year]
+```
+
+**Example 2: a solution slide that is a feature list**
+
+Before:
+```
+OUR SOLUTION
+AI-powered, cloud-based, all-in-one booking platform with 25+ features:
+real-time sync, smart pricing, CRM, reviews, gift cards, analytics,
+multi-language, API, reports, marketing tools...
+```
+What is wrong: the reader cannot tell which feature fixes which pain. Buzzwords say nothing a reader can check.
+
+After:
+```
+HEADLINE: Tidepost lets customers book and pay for a boat tour in 2 minutes, day or night
+
+1. Bookings come in after hours: customers book and pay online 24/7
+2. No more double bookings: one live calendar per boat
+3. Simple to start: flat monthly price, set up in [X] minutes
+
+[One screenshot of the booking page]
+```
+
+**Example 3: problem and solution do not match**
+
+Before:
+```
+PROBLEM: Operators miss late bookings and get double bookings
+SOLUTION: Tidepost helps operators get more reviews, run social media ads
+and send newsletters
+```
+What is wrong: the solution answers a different problem. The reader is left asking "so how do you fix the missed bookings?"
+
+After:
+```
+PROBLEM                                      SOLUTION
+1. Late calls go unanswered            ->    1. Online booking and payment 24/7
+2. Double bookings in busy weeks       ->    2. One live calendar per boat
+3. Big sites are costly and slow       ->    3. Flat monthly price, quick set-up
+(Reviews and newsletters move to the product slide or the roadmap)
+```
+In your speaker notes, add the story of one real operator you spoke to (see [section 7](#7-speaker-notes-that-help-what-to-write-under-each-slide)).
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Use the same layout on both slides | Build the problem slide, then right-click it in the slide list > **Duplicate Slide** and change the text | Build the problem slide, then right-click it in the slide list > **Duplicate slide** and change the text |
+| Make 3 equal columns | Insert > Text Box, type point 1, then Ctrl+D twice | Insert > Text box, type point 1, then Ctrl+D twice |
+| Space the columns evenly | Select all 3 > Shape Format > Align > **Distribute Horizontally** | Select all 3 > Arrange > Distribute > **Horizontally** |
+| Add number circles | Insert > Shapes > Oval, hold Shift while you draw, type 1, then Ctrl+D | Insert > Shape > Shapes > Oval, hold Shift while you draw, double-click and type 1, then Ctrl+D |
+| Add the source line | Insert > Text Box at the bottom, 10 to 12 pt | Insert > Text box at the bottom, 10 to 12 pt |
+
+**Tip:** avoid SmartArt for these points. It can turn into a picture when the deck moves between apps (see [section 12](#12-google-slides-vs-powerpoint-10-tasks-side-by-side)). Plain text boxes stay editable.
+
+### Fill-in template (copy this)
+```
+PROBLEM SLIDE
+HEADLINE: [who] [has what pain], in one sentence
+1. [pain in numbers] ([source], [date])
+2. [second pain, or a short real customer quote]
+3. [how they handle it today] + [why that falls short]
+SOURCE: [where each number comes from], [date]
+
+SOLUTION SLIDE
+HEADLINE: [product] lets [who] [main result]
+1. [result for pain 1]: [how, in 5 to 8 words]
+2. [result for pain 2]: [how, in 5 to 8 words]
+3. [result for pain 3]: [how, in 5 to 8 words] ([proof], [date], if you have it)
+PICTURE (optional): one screenshot
+SPEAKER NOTES: one real customer story; IF ASKED "[likely question]": [one-line honest answer]
+```
+
+### Quick checklist (copy this)
+```
+[ ] Problem headline names one customer and one pain
+[ ] Solution headline names the product and the main result
+[ ] 3 proof points on each slide, about 12 words or less each
+[ ] At least one problem point has a number or real quote with a source
+[ ] Today's fix is shown, with why it falls short
+[ ] Product is not named on the problem slide
+[ ] Each solution point starts with the result, then how
+[ ] Solution points answer problem points in the same order
+[ ] Same layout and numbering on both slides
+[ ] No buzzwords (AI-powered, next-generation, all-in-one)
+[ ] Extra features moved to the product slide
+[ ] Pilot results have a number and a date, or are left out
+```
+
+### Common mistakes
+- **A problem for "everyone".** If everyone has it, no one feels it. Name the one customer who feels it most.
+- **Starting with your product.** Readers do not care about the fix until they believe the pain.
+- **Made-up or old numbers.** One number that fails a quick check makes readers doubt the whole deck.
+- **Ten features on the solution slide.** People remember 3 points at most. Pick the 3 that fix the 3 pains.
+- **Problem and solution that do not match.** Run the mirror test before you send.
+- **Two different stories.** The pain on slide 2 must be the same pain your numbers, market and ask slides talk about.
+
+Clear problem and solution slides help people understand your idea fast. They do not guarantee a meeting, a sale or an investment.
 
 ---
 
