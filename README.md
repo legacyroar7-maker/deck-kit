@@ -18,8 +18,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 11. [Team slide that builds trust: what to show for each person](#11-team-slide-that-builds-trust-what-to-show-for-each-person)
 12. [Google Slides vs PowerPoint: 10 tasks side by side](#12-google-slides-vs-powerpoint-10-tasks-side-by-side)
 13. [Problem and solution slides: one headline and 3 proof points each](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)
+14. [Market size slide: TAM, SAM and SOM in plain words](#14-market-size-slide-tam-sam-and-som-in-plain-words)
 
-More guides are coming soon: a market size slide and agenda and section divider slides.
+More guides are coming soon: agenda and section divider slides, and a traction slide.
 
 ---
 
@@ -1375,6 +1376,181 @@ SPEAKER NOTES: one real customer story; IF ASKED "[likely question]": [one-line 
 - **Two different stories.** The pain on slide 2 must be the same pain your numbers, market and ask slides talk about.
 
 Clear problem and solution slides help people understand your idea fast. They do not guarantee a meeting, a sale or an investment.
+
+---
+
+## 14. Market size slide: TAM, SAM and SOM in plain words
+
+The market slide answers one question: **how big can this get?** Most decks show one giant number from a report and say "if we get 1%...". Investors skip that. They trust a number they can check: who the customers are, how many there are, what each one pays you a year, and where the count comes from.
+
+The rule: **count your customers and multiply by what each one pays you a year. Show TAM, SAM and SOM, each with a source and the year of the data.**
+
+It is usually slide 5 (see [section 1](#1-the-10-slide-investor-deck-outline)).
+
+### TAM, SAM and SOM in plain words
+| Term | Plain meaning | The question it answers | Example (Tidepost demo) |
+|---|---|---|---|
+| **TAM** (total addressable market) | Every customer in the world who could use this kind of product, x what each pays a year | How big could this get if everyone bought? | All small boat tour operators worldwide x yearly price |
+| **SAM** (serviceable available market) | The part of TAM you can sell to **today**: your countries, language and type of customer | How much could we sell with the product and reach we have now? | Operators with 1 to 5 boats in our first 3 countries x yearly price |
+| **SOM** (serviceable obtainable market) | The part of SAM you plan to **win** in the next few years, from your sales plan | What will we really win, and by when? | [X] operators we plan to win by [year] x yearly price |
+
+Think of three circles, one inside the other: TAM is the big outside circle, SAM sits inside it, SOM is the small circle in the middle.
+
+### Two ways to count: top-down and bottom-up
+| Way | How it works | Good for | Weak spot |
+|---|---|---|---|
+| **Top-down** | Start from a big industry total in a report, then take a share of it | A quick check of the size of the whole industry | "1% of a huge market" says nothing about how you get there. The report often counts things you do not sell. |
+| **Bottom-up** | Number of customers x what one customer pays you a year | Your main numbers. It shows you know your customer and your price, and anyone can check the math. | Needs a real count and a real price, so it takes more work |
+
+Use **bottom-up** for the slide. Use top-down only as a sense check: if your bottom-up number is bigger than the whole industry, something is wrong.
+
+Bottom-up formula:
+```
+[number of customers]  x  [what one customer pays you a year]  =  [market size a year]
+```
+Practice math (made-up numbers, not real data): 2,000 operators x €600 a year = €1,200,000 a year.
+
+**Count what customers pay you, not what they sell.** For Tidepost that is the subscription fee, not the value of the boat tours booked through the app (see example 2 in [section 10](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)).
+
+### Build your 3 numbers in 6 steps
+| Step | What to do | Tidepost demo |
+|---|---|---|
+| **1. Name one customer** | Who exactly pays you? Use the same customer as on your problem slide (see [section 13](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)). | Small boat tour operators |
+| **2. Count them (TAM)** | Find a source you can name: a government business register or statistics office, a trade association, an official tourism board, a licence list. Write down the year of the data. | [X] boat tour operators worldwide ([source], [year of data]) |
+| **3. Set the yearly price** | Use your real price x 12, or what pilot customers pay. Not a price you hope to charge one day. | €[Y] a month x 12 = €[Z] a year |
+| **4. Filter to who you can serve today (SAM)** | Keep only the countries, languages, sizes and rules you can serve now. Say each filter out loud. | Operators with 1 to 5 boats in [country 1], [country 2], [country 3] |
+| **5. Take what you can win (SOM)** | Use your sales plan: new customers a month x months, checked against your team and budget. | [X] new operators a month x [X] months = [X] operators by [year] |
+| **6. Label and check** | Each number gets a currency, "a year", a source and the year of the data. SOM must match your financial plan and your ask slide. | See the fill-in template below |
+
+### How to show your source and year
+Label format:
+```
+[amount] a year  |  [who is counted, where]  |  Source: [name of source], [year of data]
+€[X] a year      |  [X] operators with 1 to 5 boats in [3 countries]  |  Source: [register name], [year]
+```
+
+7 rules for sources:
+1. **Give the year of the data, not the year you found it.** A 2026 article that quotes 2022 figures is 2022 data.
+2. **Name the source so someone can find it.** Organisation + report or table name + year. Not "Google", "industry reports" or "research shows".
+3. **One currency and "a year" on all three numbers.** Do not mix yearly and monthly amounts.
+4. **Show the math** in a small line or in the appendix: count x price = amount.
+5. **Say when it is an estimate.** Write "estimate", and if you changed currency, "converted at [rate] on [date]".
+6. **Round down, never up**, and keep one number style (€1.2M or €1,200,000, not both).
+7. **Keep a source list** with links in the appendix or your data room, so you can answer "where is this from?" in one minute.
+
+### Layout rules
+- **Headline says the point**, not "Market size" (see [section 2](#2-insight-headlines-8-before-and-after-examples)).
+- **Three circles inside each other** (TAM outside, SOM in the middle) or **three bars** from big to small. Not drawn to scale? Write "not to scale" in small text.
+- **Inside or next to each circle:** the amount a year (32 to 44 pt) and one short line on who is counted (14 to 16 pt).
+- **Strongest colour on SOM**, lighter shades for SAM and TAM, so the eye lands on what you will win.
+- **Math line and sources at the bottom**, 10 to 12 pt.
+- **Three numbers only.** A market growth rate can go in the notes, with its own source and year.
+
+### 3 before and after examples
+Made-up company Tidepost (a booking app for small boat tour operators). Fill the [brackets] with your own real numbers and sources.
+
+**Example 1: one giant top-down number**
+
+Before:
+```
+MARKET
+$[X] billion global travel market!
+If we get just 1%, we make $[X] million.
+```
+What is wrong: the travel market includes flights and hotels, which Tidepost does not sell. There is no plan behind "1%". No source, no year.
+
+After:
+```
+HEADLINE: [X] small boat tour operators in our first 3 countries can use Tidepost today
+
+TAM  €[X] a year          [X] boat tour operators worldwide x €[Z] a year
+SAM  €[X] a year          [X] operators with 1 to 5 boats in [3 countries] x €[Z] a year
+SOM  €[X] a year by [year]  [X] operators we plan to win x €[Z] a year
+
+Sources: operator count from [source], [year of data]. Price: Tidepost plan €[Y] a month x 12.
+```
+
+**Example 2: market counted as what customers sell**
+
+Before:
+```
+SAM: €[X] million of boat tours sold each year in [3 countries]
+```
+What is wrong: that is what tourists spend on tours. Most of that money goes to the operators. Tidepost only earns its subscription, so this number makes the market look many times bigger than it is.
+
+After:
+```
+SAM: €[X] a year = [X] operators x €[Z] a year subscription
+Notes: tourists spend about €[X] million a year on these tours ([source], [year]).
+That is context only, not Tidepost's market.
+```
+
+**Example 3: neat numbers with no source, and a SOM that does not match the plan**
+
+Before:
+```
+TAM €[X]B    SAM €[X]B (10% of TAM)    SOM €[X]M (10% of SAM)
+```
+What is wrong: "10% of" steps look made up. No source or year. SOM is many times bigger than the revenue in the financial plan, so investors stop trusting both.
+
+After:
+```
+SOM  €[X] a year by [year]
+   = [X] new operators a month x [X] months x €[Z] a year
+Matches: financial plan, year [3]; ask slide "[X] operators by [year]"
+Source: Tidepost sales plan, [month year]. Price: current plan.
+```
+In your speaker notes, add a one-line answer to "How did you count?" (see [section 7](#7-speaker-notes-that-help-what-to-write-under-each-slide)).
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Draw 3 circles | Insert > Shapes > Oval, hold Shift while you draw, then Ctrl+D twice and resize to big, medium, small | Insert > Shape > Shapes > Oval, hold Shift while you draw, then Ctrl+D twice and resize |
+| Stack them inside each other | Select all 3 > Shape Format > Align > **Align Center**, then **Align Bottom** | Select all 3 > Arrange > Align > **Center**, then **Bottom** |
+| Put the big circle behind | Right-click the TAM circle > **Send to Back** | Right-click the TAM circle > Order > **Send to back** |
+| Label a small circle | Insert > Text Box next to it + Insert > Shapes > Line to point at it | Insert > Text box next to it + Insert > Line to point at it |
+| Add the math and source line | Insert > Text Box at the bottom, 10 to 12 pt | Insert > Text box at the bottom, 10 to 12 pt |
+
+**Tip:** keep the count, price and sources in one sheet. Then the market, numbers and ask slides always show the same figures. Run [section 5](#5-before-you-send-your-deck-15-point-checklist) before you send.
+
+### Fill-in template (copy this)
+```
+HEADLINE: [product] can reach [who] in [where], worth [SAM amount] a year today
+
+TAM: [amount] a year = [number] [who, everywhere] x [price a year]
+SAM: [amount] a year = [number] [who you can serve today, where] x [price a year]
+SOM: [amount] a year by [year] = [customers you plan to win] x [price a year]
+
+MATH LINE: [count] x [price a year] = [amount]
+SOURCES: [count source], [year of data]; price: [where it comes from]
+SPEAKER NOTES: IF ASKED "How did you count?": [one-line honest answer]
+```
+
+### Quick checklist (copy this)
+```
+[ ] Same customer as on the problem slide
+[ ] TAM, SAM and SOM each = count x price a year
+[ ] Price is what customers pay you, not what they sell
+[ ] Price is your real price or pilot price
+[ ] SAM filters (countries, size, language) are named
+[ ] SOM comes from the sales plan and matches the financial plan and ask
+[ ] Every number has a currency and "a year"
+[ ] Every count has a named source and the year of the data
+[ ] Estimates and currency changes are marked
+[ ] Rounded down, one number style
+[ ] Headline says the point, not "Market size"
+[ ] Source list with links in the appendix
+```
+
+### Common mistakes
+- **"If we get 1%..."** A share of a huge number is not a plan. Count real buyers.
+- **Counting what customers sell instead of what they pay you.** It makes the market look far bigger than it is, and investors notice.
+- **A TAM for the whole industry.** "Global travel" is not Tidepost's market. Keep TAM to customers who could use your kind of product.
+- **Old or nameless sources.** "Industry reports" with no name or year cannot be checked, so it does not help.
+- **A SOM bigger than your plan.** If the plan says [X] customers by [year], the SOM must say the same.
+- **Different numbers on different slides.** Check market, numbers, model and ask slides side by side.
+
+A clear market slide helps investors check your thinking. It does not guarantee a meeting or an investment.
 
 ---
 
