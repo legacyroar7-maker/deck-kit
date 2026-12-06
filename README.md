@@ -19,8 +19,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 12. [Google Slides vs PowerPoint: 10 tasks side by side](#12-google-slides-vs-powerpoint-10-tasks-side-by-side)
 13. [Problem and solution slides: one headline and 3 proof points each](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)
 14. [Market size slide: TAM, SAM and SOM in plain words](#14-market-size-slide-tam-sam-and-som-in-plain-words)
+15. [Agenda and section divider slides: when to use them and 5 layout rules](#15-agenda-and-section-divider-slides-when-to-use-them-and-5-layout-rules)
 
-More guides are coming soon: agenda and section divider slides, and a traction slide.
+More guides are coming soon: a traction slide and a competition slide.
 
 ---
 
@@ -1551,6 +1552,230 @@ SPEAKER NOTES: IF ASKED "How did you count?": [one-line honest answer]
 - **Different numbers on different slides.** Check market, numbers, model and ask slides side by side.
 
 A clear market slide helps investors check your thinking. It does not guarantee a meeting or an investment.
+
+---
+
+## 15. Agenda and section divider slides: when to use them and 5 layout rules
+
+In a long deck, people get lost. They stop listening and start wondering "how much longer?" or "where are we?". An **agenda slide** shows the route at the start. A **section divider** shows where you are at the start of each part.
+
+The rule: **use them when the talk is longer than about 15 minutes or 15 slides, or has 3 or more parts. Use the exact same part names on the agenda, on every divider and in the footer.**
+
+In a short 10-slide investor pitch, skip both. Every slide counts there, and the order of the slides already tells the story (see [section 1](#1-the-10-slide-investor-deck-outline)).
+
+### When to use them
+| Deck | Agenda slide? | Section dividers? | Why |
+|---|---|---|---|
+| **10-slide investor pitch** | No | No | A spare slide costs attention. Your headlines carry the story. |
+| **Sales deck, 10 to 15 slides** | Optional: one line on the title slide | No | "Today: your problem, our fix, price, next steps" is enough. |
+| **Training or workshop, 30 minutes or more** | Yes | Yes | People need to know what they will learn, and when the next part starts. |
+| **Board or quarterly update** | Yes, with a time or owner for each part | Yes, if 3 or more parts | Keeps the meeting on time and shows who speaks when. |
+| **Talk or webinar, 20 minutes or more** | Yes, short | Optional | Helps people who join late find their place. |
+| **Deck people read alone** (sent by email) | Yes, with clickable links | Yes | The reader can jump to the part they care about. |
+
+### What goes on an agenda slide
+| Part | What to write | Example (Tidepost demo) |
+|---|---|---|
+| **Headline** | What people will have or be able to do at the end, not the word "Agenda" | In 60 minutes you will take your first online booking |
+| **3 to 6 parts** | A number + a short name of 2 to 5 words. Start with a verb for training decks. | 2 Open your calendar |
+| **Time** (optional) | Minutes for each part, or a clock time for meetings | 15 min |
+| **Owner** (optional) | Who leads each part, for board or team meetings | [Name], Head of Sales |
+| **Breaks** (optional) | Breaks and questions, so people can plan | Questions, 10 min |
+
+### What goes on a section divider
+Only four things:
+1. **The part number**, big: "2".
+2. **The part name**, word for word as on the agenda: "Open your calendar".
+3. **One line** on what this part answers or what people will be able to do: "You will add your tour times and close the days you do not sail."
+4. **A "you are here" marker**: the agenda list again with this part highlighted and the rest in grey, or a small "Part 2 of 4".
+
+Nothing else. No bullet lists, no charts, no screenshots.
+
+Pick **one style** and use it for every divider:
+- **Style A, repeated agenda:** the full agenda list, this part in a strong colour and bold, the others in light grey. Best for training and meetings.
+- **Style B, big number:** a coloured background with a large number and the part name. Best for talks, where the screen should stay simple.
+
+### 5 layout rules
+1. **Same words everywhere.** The agenda item, the divider title and the footer label use the exact same words. "Calendar setup" on the agenda and "Managing availability" on the divider looks like two different topics.
+2. **3 to 6 parts, 2 to 5 words each.** More than 6? Group them. One part with only one slide? Join it to the next part.
+3. **One look for all dividers.** Same layout, colour, fonts and position on every divider. Only the number, name and one line change. Make it once as a layout (see "How to build it").
+4. **Show where people are.** Highlight the current part (strong colour, bold) and grey out the rest, or add "Part 2 of 4". Done parts can get a small tick on the agenda for training decks.
+5. **Big text, lots of space.** Divider title 36 to 54 pt, agenda items at least 20 pt. Give dividers a different background from content slides, so they stand out when someone flips through the deck. Line everything up on the same left edge (see [section 6](#6-alignment-shortcuts-10-tips-for-powerpoint-and-google-slides)).
+
+### Demo: Tidepost new operator training deck (made-up company)
+Tidepost runs a 60-minute online training for boat tour operators who just signed up. The deck has 24 slides in 4 parts.
+
+**Agenda slide (slide 2):**
+```
+HEADLINE: In 60 minutes you will take your first online booking
+
+1  Set up your boats       10 min
+2  Open your calendar      15 min
+3  Take a booking          15 min
+4  Get paid                10 min
+   Questions               10 min
+```
+
+**Divider for part 2 (slide 8), Style A:**
+```
+Part 2 of 4
+
+2  Open your calendar
+You will add your tour times and close the days you do not sail.
+
+1 Set up your boats   [grey, with a tick]
+2 Open your calendar  [strong colour, bold]
+3 Take a booking      [grey]
+4 Get paid            [grey]
+```
+
+**Slide map:**
+| Slides | What |
+|---|---|
+| 1 | Title |
+| 2 | Agenda |
+| 3 | Divider: 1 Set up your boats |
+| 4 to 7 | Part 1 content |
+| 8 | Divider: 2 Open your calendar |
+| 9 to 13 | Part 2 content |
+| 14 | Divider: 3 Take a booking |
+| 15 to 19 | Part 3 content |
+| 20 | Divider: 4 Get paid |
+| 21 to 23 | Part 4 content |
+| 24 | Recap, next steps and questions |
+
+Footer on every content slide: "Tidepost training | 2 Open your calendar". Same words as the agenda.
+
+### 3 before and after examples
+Made-up company Tidepost. Swap in your own parts and times.
+
+**Example 1: an agenda that is only a topic list**
+
+Before:
+```
+AGENDA
+- Introduction
+- Overview
+- Features
+- Settings
+- Payments
+- Misc
+- Q&A
+```
+What is wrong: "Agenda" as the headline says nothing. 7 vague topics, no times, no goal. "Misc" tells people nothing.
+
+After:
+```
+HEADLINE: In 60 minutes you will take your first online booking
+
+1  Set up your boats       10 min
+2  Open your calendar      15 min
+3  Take a booking          15 min
+4  Get paid                10 min
+   Questions               10 min
+```
+
+**Example 2: names that change from slide to slide**
+
+Before:
+```
+Agenda:   2  Calendar setup
+Divider:  Managing Availability
+Footer:   Scheduling module
+```
+What is wrong: three names for one part. People think they missed something, or that the agenda is wrong.
+
+After:
+```
+Agenda:   2  Open your calendar
+Divider:  2  Open your calendar
+Footer:   Tidepost training | 2 Open your calendar
+```
+
+**Example 3: a divider stuffed with content**
+
+Before:
+```
+TAKE A BOOKING
+- Customers book on your Tidepost page
+- You get an email and a phone alert
+- Check the booking in your calendar
+- Send a reminder the day before
+- Mark no-shows after the tour
+[screenshot of the booking screen]
+```
+What is wrong: it is a content slide pretending to be a divider. The pause between parts is gone, and the text is too small to read.
+
+After:
+```
+Divider (slide 14):
+  Part 3 of 4
+  3  Take a booking
+  You will see a booking arrive and confirm it in 2 clicks.
+
+Next slide (slide 15):
+  HEADLINE: Every booking shows up in your calendar and on your phone
+  [screenshot of the booking screen, with 3 short labels]
+```
+The 5 bullets become the content slides of part 3, one idea per slide. Put what you will say in the speaker notes (see [section 7](#7-speaker-notes-that-help-what-to-write-under-each-slide)).
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Use a divider layout | Home > Layout > **Section Header** (built in). To change its look for every divider: View > **Slide Master**, edit the Section Header layout, then Close Master View. | Slide > Apply layout > **Section header** (built in). To change its look for every divider: Slide > **Edit theme**, edit the Section header layout, then close it. |
+| Make the "you are here" agenda | Finish the agenda slide, press **Ctrl+D** to copy it once for each part, then on each copy make the current part bold and the rest light grey | Same: **Ctrl+D**, then recolour the text on each copy |
+| Link agenda items to dividers | Select the text > Insert > **Link** > **Place in This Document** (Mac: This Document) > pick the divider slide | Select the text > Insert > **Link** (Ctrl+K) > **Slides in this presentation** > pick the divider slide |
+| Clickable agenda in one step | Insert > Zoom > **Summary Zoom**, then tick the first slide of each part (Microsoft 365 and PowerPoint 2019 or newer) | No built-in version. Use links (row above). |
+| Group slides while you edit | Home > Section > **Add Section**, and give it the same name as the agenda part | No built-in sections. Your divider slides do this job in the slide list. |
+| Add the footer label | Insert > **Header & Footer** > tick Footer, type "[deck name] \| [part name]" | Insert a text box on the layout in Slide > Edit theme, or on each slide |
+
+**Tip:** build the agenda last. Write the parts first, then copy their names into the agenda, so the words match from the start.
+
+### Fill-in template (copy this)
+```
+AGENDA SLIDE
+HEADLINE: [what people will have or be able to do at the end]
+1  [part name, 2 to 5 words]    [time]   [owner, optional]
+2  [part name]                  [time]
+3  [part name]                  [time]
+4  [part name]                  [time]
+   [Questions or break]         [time]
+
+DIVIDER SLIDE (one per part, same layout every time)
+Part [X] of [Y]
+[X]  [part name, word for word as on the agenda]
+[One line: what this part answers or what people will be able to do]
+[Agenda list again: this part bold and coloured, the rest grey]
+
+FOOTER ON CONTENT SLIDES: [deck name] | [part number] [part name]
+```
+
+### Quick checklist (copy this)
+```
+[ ] Deck is long enough to need them (15+ minutes, 15+ slides or 3+ parts)
+[ ] Agenda headline says the goal, not "Agenda"
+[ ] 3 to 6 parts, 2 to 5 words each, no "Misc"
+[ ] Times add up to the length of the meeting
+[ ] Part names match word for word on agenda, dividers and footer
+[ ] Every divider uses the same layout and colour
+[ ] Each divider has only: number, name, one line, "you are here" marker
+[ ] Current part highlighted, the rest grey
+[ ] Divider title 36 to 54 pt, agenda items 20 pt or bigger
+[ ] Dividers look different from content slides
+[ ] Agenda links work (deck sent to read alone)
+[ ] Last slide recaps the parts and the next step
+```
+
+### Common mistakes
+- **An agenda in a 10-slide pitch.** It wastes one of your few slides. Let the headlines tell the story.
+- **"Agenda" as the headline.** Everyone can see it is an agenda. Use the headline to say what people get from the talk.
+- **Too many parts.** Ten agenda items look like a long day. Group them into 3 to 6.
+- **Names that drift.** If the divider uses other words than the agenda, people think they missed a part.
+- **Dividers that change style.** A new colour or layout on each divider looks unfinished. Use one layout.
+- **Content on the divider.** Bullets and screenshots belong on the next slide. The divider is a short pause.
+- **Times that do not add up.** If the parts add up to 75 minutes in a 60-minute slot, people stop trusting the plan.
+
+Clear agenda and divider slides help people follow a long talk. The teaching still happens on the content slides in between.
 
 ---
 
