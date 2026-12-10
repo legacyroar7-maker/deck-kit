@@ -20,8 +20,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 13. [Problem and solution slides: one headline and 3 proof points each](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)
 14. [Market size slide: TAM, SAM and SOM in plain words](#14-market-size-slide-tam-sam-and-som-in-plain-words)
 15. [Agenda and section divider slides: when to use them and 5 layout rules](#15-agenda-and-section-divider-slides-when-to-use-them-and-5-layout-rules)
+16. [Traction slide: which proof to show at each stage and how to label it](#16-traction-slide-which-proof-to-show-at-each-stage-and-how-to-label-it)
 
-More guides are coming soon: a traction slide and a competition slide.
+More guides are coming soon: a competition slide and an ask slide.
 
 ---
 
@@ -783,6 +784,8 @@ APPENDIX:        A1 [ ]  A2 [ ]  A3 [ ]
 The numbers slide (often called "traction" or "key metrics") is where investors slow down and read closely. A slide with 9 numbers, no dates and unclear units makes them doubt all of them. A slide with 4 to 6 clear, dated numbers is easy to trust and easy to check.
 
 The rule: **4 to 6 numbers, each with a unit, a date and a source.** Everything else goes to the appendix.
+
+Not sure which kind of proof to lead with (waitlist, pilots, paying customers)? See [section 16](#16-traction-slide-which-proof-to-show-at-each-stage-and-how-to-label-it).
 
 ### Step 1: pick 4 to 6 numbers for your stage
 | Your stage | Pick from these | Leave off the slide |
@@ -1776,6 +1779,195 @@ FOOTER ON CONTENT SLIDES: [deck name] | [part number] [part name]
 - **Times that do not add up.** If the parts add up to 75 minutes in a 60-minute slot, people stop trusting the plan.
 
 Clear agenda and divider slides help people follow a long talk. The teaching still happens on the content slides in between.
+
+---
+
+## 16. Traction slide: which proof to show at each stage and how to label it
+
+The traction slide answers one question: **is there proof that people want this?** Investors trust what customers did (signed, paid, came back) more than what they said or clicked. A slide full of followers and page views makes a young company look weaker, not stronger.
+
+The rule: **lead with the strongest proof you have for your stage, show it honestly, and put a date and a source on every piece.**
+
+It is usually slide 6 (see [section 1](#1-the-10-slide-investor-deck-outline)). If traction is your best point, move it up to slide 3 or 4. [Section 10](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them) explains each number (MRR, retention, CAC) and how to label it. This section helps you pick which proof to lead with.
+
+### The proof ladder: from weakest to strongest
+| Step | Kind of proof | What it shows | Tidepost demo |
+|---|---|---|---|
+| **1. Attention** | Followers, page views, downloads, likes | People saw it. Not that they want it. | [X] visits to the Tidepost website |
+| **2. Interest** | Waitlist sign-ups, demo requests, customer interviews | People raised a hand | [X] operators on the waitlist |
+| **3. Use** | Active users in a free pilot or beta | People tried it and kept using it | [X] operators took a booking in the free beta |
+| **4. Commitment** | Signed pilots, letters of intent (LOIs), pre-orders, deposits | People signed or put money down | [X] operators signed a paid pilot |
+| **5. Payment** | Paying customers, revenue | People pay | [X] paying operators, €[X] MRR |
+| **6. Staying and growing** | Retention, repeat buyers, customers who move to a bigger plan | People keep paying | [X]% still pay after 6 months |
+
+Lead with the highest step you have. Add 1 or 2 lower steps as support. Step 1 numbers on their own almost never help.
+
+### What to show at each stage
+| Your stage | Lead with | Support with | Leave off |
+|---|---|---|---|
+| **Idea, nothing built yet** | Customer interviews and the main thing you learned | Waitlist of real sign-ups | Followers, likes, "everyone loves the idea" |
+| **Pilot or beta** | Signed pilots (paid if you can) and active users | Pilot results, one real quote | Downloads with no use |
+| **First paying customers** | Paying customers and monthly revenue | Retention, pilots that turned into paid plans | A total since launch shown as if it were this month |
+| **Growing** | Revenue or MRR growth over 6 to 12 months | Retention, CAC payback (see [section 10](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)) | Waitlist and interview counts. You are past that stage. |
+
+### How to show each kind of proof honestly
+| Proof | Show it like this | Watch out for |
+|---|---|---|
+| **Waitlist** | Real people who confirmed their email, who they are, and when they joined | Test, duplicate or bought sign-ups. Remove them. |
+| **Customer interviews** | How many, who, when, and the main thing you heard | "Everyone said they would buy." Saying is not buying. |
+| **Pilot** | How many, free or paid, start and end dates, what success means, the result | Calling a free trial a "partnership" |
+| **Letter of intent (LOI)** | "[X] signed letters of intent (non-binding)" | Showing LOIs as customers or as revenue. Most LOIs do not oblige anyone to buy. |
+| **Pre-orders or deposits** | Number of orders and money received, with the date | Counting orders that were cancelled or refunded |
+| **Paying customers and revenue** | Monthly numbers with a date (see [section 10](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)) | Mixing one-off fees with monthly income |
+| **Customer quote** | Real words, short, with name and role only if the person said yes in writing | Edited or made-up quotes. Quotes with no date or permission. |
+| **Customer logos** | Only real customers or signed pilots, only with written permission | Logos of companies that only took a call or a free demo |
+
+### Label every piece with a date and a source
+Label format:
+```
+[number]  [what it counts]                [date or period]     Source: [where it comes from]
+[X]       operators on a paid pilot        as of 30 Sep 2026    Source: signed pilot agreements
+```
+
+6 rules:
+1. **A date on everything.** "As of [date]" for a count, a month or quarter for money.
+2. **Name the source** so you can show it if asked: payment dashboard, app database, signed agreements, survey file.
+3. **Show monthly numbers, not only a total since launch.** A total always goes up, even when growth stops, and investors know it. If you show a total, label it "total since [month year]".
+4. **Say free or paid.** "2 pilots" and "2 paid pilots at €[X] each" are very different.
+5. **Write "non-binding" for LOIs** and "estimate" for anything not final.
+6. **Same number on every slide.** Traction, numbers, market and ask slides must match.
+
+### Layout rules
+- **Headline says the point**, not "Traction" (see [section 2](#2-insight-headlines-8-before-and-after-examples)).
+- **Strongest proof first**, top left and biggest, where people look first.
+- **3 to 5 proof tiles**, or one chart + 2 or 3 tiles. Not both a full grid and a chart.
+- **One chart at most:** a monthly column chart, axis starting at zero, date range in the chart title (see [section 3](#3-chart-chooser-which-chart-for-which-message)).
+- **One quote at most**, under 25 words, with name and role only if they gave permission.
+- **Footnote** at the bottom (10 to 12 pt): sources and the date you pulled the numbers.
+
+### 3 before and after examples
+Made-up company Tidepost (a booking app for small boat tour operators). Fill the [brackets] with your own real numbers and sources.
+
+**Example 1: attention numbers instead of proof (before launch)**
+
+Before:
+```
+TRACTION
+[X]k Instagram followers
+[X]k website visits
+[X] app downloads
+Huge interest!
+```
+What is wrong: these show that people saw Tidepost, not that operators want it. No dates, no source. "Huge interest" is a claim, not proof.
+
+After:
+```
+HEADLINE: [X] boat tour operators asked to join before launch, and [X] signed a pilot
+
+[X]  operators interviewed, [month] to [month year]
+[X]  operators on the waitlist (confirmed emails), as of [date]
+[X]  signed pilots starting [month year] ([X] paid, [X] free)
+
+Sources: interview notes; waitlist export [date]; signed pilot agreements.
+```
+
+**Example 2: a total line that hides a slowdown**
+
+Before:
+```
+TRACTION
+[line chart: "Total bookings since launch", going up and to the right, no dates on the axis]
+```
+What is wrong: a total always goes up, so it hides that new customers dropped in the last 2 months. No dates, no source. And bookings are what operators sell, not Tidepost's revenue.
+
+After:
+```
+HEADLINE: Paying operators grew from [Y] to [X] in 6 months
+
+[column chart: new paying operators each month, April to September 2026, axis from 0]
+[tile]  €[X] MRR, September 2026
+[tile]  [X]% of operators who joined in Q1 2026 still pay
+
+Source: payment dashboard, pulled 1 Oct 2026.
+Speaker notes: why August was lower, in one honest line.
+```
+
+**Example 3: letters of intent and logos shown as customers**
+
+Before:
+```
+OUR CUSTOMERS
+[logo] [logo] [logo] [logo] [logo] [logo]
+6 partners on board!
+```
+What is wrong: 2 are paid pilots, 3 are non-binding LOIs and 1 only took a demo call. None of them said yes to showing their logo. If an investor calls one of them, trust is gone.
+
+After:
+```
+HEADLINE: 2 operators pay for a pilot, and 3 more signed letters of intent
+
+2  paid pilots, €[X] each, [month] to [month year]
+3  signed letters of intent (non-binding), [month year]
+
+"[Short real quote, under 25 words]"
+[Name], [role], [company] (shared with permission)
+
+Source: signed pilot agreements and LOIs.
+```
+In your speaker notes, add a one-line answer to "What happens when the pilots end?" (see [section 7](#7-speaker-notes-that-help-what-to-write-under-each-slide)).
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Make proof tiles | Insert > Shapes > Rectangle, type the number and label inside, then Ctrl+D to copy it | Insert > Shape > Shapes > Rectangle, double-click to type, then Ctrl+D to copy it |
+| Space the tiles evenly | Select all tiles > Shape Format > Align > **Distribute Horizontally** | Select all tiles > Arrange > Distribute > **Horizontally** |
+| Add a monthly column chart | Insert > Chart > Column > **Clustered Column**, then type your monthly numbers in the sheet that opens | Insert > Chart > **Column**, click the chart, open the link menu in its top right corner > **Open source** and type your numbers |
+| Show the number on each bar | Click the chart > Chart Design > Add Chart Element > **Data Labels** | In the source Sheet: edit the chart > Customize > Series > tick **Data labels**, then click **Update** on the chart in Slides |
+| Add the source line | Insert > Text Box at the bottom, 10 to 12 pt | Insert > Text box at the bottom, 10 to 12 pt |
+
+**Tip:** keep every traction number in one sheet with its date and source next to it. Then your traction, numbers and ask slides always match. Run [section 5](#5-before-you-send-your-deck-15-point-checklist) before you send.
+
+### Fill-in template (copy this)
+```
+HEADLINE: [what customers did] [number] [in what time]
+
+TILE 1 (strongest): [number] [what it counts], [date or period]
+TILE 2: [number] [what it counts], [date or period]
+TILE 3: [number] [what it counts], [date or period]
+CHART (optional): [one number each month], [first month] to [last month], axis from 0
+QUOTE (optional): "[real words, under 25 words]"  [name, role], shared with permission
+
+SOURCES: [where each number comes from], pulled [date]
+LABELS: free or paid [ ]   non-binding [ ]   estimate [ ]
+SPEAKER NOTES: IF ASKED "How did you count?": [one-line honest answer]
+```
+
+### Quick checklist (copy this)
+```
+[ ] Strongest proof for my stage comes first
+[ ] No attention numbers (followers, views) on their own
+[ ] Every number has a date or period
+[ ] Every number has a named source I can show
+[ ] Monthly numbers shown, or totals labelled "total since [month year]"
+[ ] Pilots marked free or paid, with dates
+[ ] LOIs marked "non-binding", not shown as customers
+[ ] Quotes are real, short and shared with permission
+[ ] Logos only for real customers who said yes
+[ ] Chart axis starts at zero, date range in the title
+[ ] Same numbers as on the numbers, market and ask slides
+[ ] Headline says the point, not "Traction"
+```
+
+### Common mistakes
+- **Followers as traction.** Followers and page views show attention, not demand. Lead with what people signed, paid or used.
+- **A total line that only goes up.** It hides slowdowns. Show monthly numbers.
+- **LOIs shown as customers.** Most letters of intent do not oblige anyone to buy. Label them.
+- **Logos without permission.** Investors call customers. A surprised customer ends the conversation.
+- **Made-up or polished quotes.** Use real words, with permission, or no quote.
+- **Forecasts mixed with results.** Future numbers belong on the plan or ask slide, clearly marked as a plan.
+- **No date.** "500 users" could be from last week or two years ago.
+
+A clear traction slide helps investors trust your numbers. It does not guarantee a meeting or an investment.
 
 ---
 
