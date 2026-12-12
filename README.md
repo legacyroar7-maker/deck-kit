@@ -21,8 +21,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 14. [Market size slide: TAM, SAM and SOM in plain words](#14-market-size-slide-tam-sam-and-som-in-plain-words)
 15. [Agenda and section divider slides: when to use them and 5 layout rules](#15-agenda-and-section-divider-slides-when-to-use-them-and-5-layout-rules)
 16. [Traction slide: which proof to show at each stage and how to label it](#16-traction-slide-which-proof-to-show-at-each-stage-and-how-to-label-it)
+17. [Competition slide: table or 2x2 chart, and how to compare honestly](#17-competition-slide-table-or-2x2-chart-and-how-to-compare-honestly)
 
-More guides are coming soon: a competition slide and an ask slide.
+More guides are coming soon: an ask slide and a business model slide.
 
 ---
 
@@ -39,7 +40,7 @@ Investors see a lot of decks and spend only a few minutes on each one. This orde
 | 5 | **Market** | How big can this get? | Who buys, how many of them there are and what they spend. Show your maths. |
 | 6 | **Traction** | Is there proof people want it? | Real numbers only: users, revenue, growth, pilots, waitlist. Put a date on every number. |
 | 7 | **Business model** | How do you make money? | Price, who pays and how often. Cost to win a customer and what one customer is worth, if you know them. |
-| 8 | **Competition** | Who else solves this, and why will you win? | A simple table or a 2x2 chart. Name real options, including "they use a spreadsheet" or "they do nothing". |
+| 8 | **Competition** | Who else solves this, and why will you win? | A simple table or a 2x2 chart. Name real options, including "they use a spreadsheet" or "they do nothing". See [section 17](#17-competition-slide-table-or-2x2-chart-and-how-to-compare-honestly). |
 | 9 | **Team** | Why are you the right people? | Founders with the one fact that matters for each, plus key hires or advisors. |
 | 10 | **The ask** | What do you want, and what will it get done? | The amount you are raising, what it pays for (3 or 4 parts) and the milestone it gets you to. |
 
@@ -1968,6 +1969,219 @@ SPEAKER NOTES: IF ASKED "How did you count?": [one-line honest answer]
 - **No date.** "500 users" could be from last week or two years ago.
 
 A clear traction slide helps investors trust your numbers. It does not guarantee a meeting or an investment.
+
+---
+
+## 17. Competition slide: table or 2x2 chart, and how to compare honestly
+
+The competition slide answers one question: **who else solves this problem, and why will customers pick you?** Investors already know there are other options. A slide that says "no competitors" tells them you have not looked, or that nobody needs this.
+
+The rule: **compare yourself with what customers really use today, on the things they really choose on, and be honest about where others are better.**
+
+It is usually slide 8 (see [section 1](#1-the-10-slide-investor-deck-outline)). It follows from your problem slide ([section 13](#13-problem-and-solution-slides-one-headline-and-3-proof-points-each)): the way customers handle the problem today is your first competitor.
+
+### Step 1: list the real alternatives
+Write down everything a customer could use instead of you, not only companies like yours.
+
+| Type of alternative | What it means | Tidepost demo |
+|---|---|---|
+| **Do nothing** | Live with the problem | Operators miss bookings after hours and accept it |
+| **Do it by hand** | Phone, email, paper diary, a spreadsheet | Bookings by phone, a shared spreadsheet as the calendar |
+| **General tools** | Tools made for every kind of business | General booking software used by salons and gyms |
+| **Big platforms** | Large marketplaces that solve part of the problem | Big tour marketplaces that list tours and take a commission |
+| **Direct competitors** | Companies doing almost the same thing | [Competitor A], [Competitor B]: booking apps for tour operators |
+
+Pick 3 to 5 for the slide. Keep "do it by hand" or "do nothing" if that is what most customers do today. Check every competitor yourself (website, price page, free trial) and write down the date you checked.
+
+### Step 2: pick 4 to 6 things buyers choose on
+Use what customers told you in interviews, not the features only you have.
+
+| Comparison point | Use it? | Why |
+|---|---|---|
+| Customers can book and pay online at any hour | Yes | Operators named it as their main pain |
+| Setup time for a 1 to 3 boat business | Yes | Small operators have no IT person and little time |
+| Monthly price for a small operator | Yes | Every buyer asks, and it can be checked |
+| Commission taken on each booking | Yes | A real cost difference against big platforms |
+| "AI-powered" | No | Buyers choose on results, not on how it is built |
+| "Innovative" or "best design" | No | An opinion that nobody can check |
+| A feature name only you use | No | Only you can tick it, so it proves nothing |
+
+### Step 3: table or 2x2 chart?
+| Use a table when | Use a 2x2 chart when |
+|---|---|
+| You compare 4 to 6 points | Two points matter most and the options really differ on them |
+| The facts are yes, partly, no or a price | You can place every option from facts, not feelings |
+| People will read the deck alone | You present live and want one quick picture |
+| You are not sure (most decks) | Both axes are things buyers choose on, not "good vs bad" |
+
+Not sure? Use a table. It is easier to check and harder to bend.
+
+### What to claim, and what not to claim
+| Do not write | Write instead |
+|---|---|
+| "We have no competitors" | "Most operators use phone and a spreadsheet today" |
+| "The only..." or "The first..." | Only what you checked, with the date: "None of the [X] booking apps we checked on [date] handle weather cancellations" |
+| "The best" or "Market leader" | The fact behind it: "Set up in [X] minutes on average in our pilot" |
+| A competitor price or feature from memory | Facts from their public website, with "checked [date]" in the footnote |
+| "[Competitor] is outdated" | Neutral facts. No put-downs: investors may know them or have backed them. |
+| A tick in every box for you, none for others | Honest marks, including the places where others win |
+| Competitor logos | Names in plain text. Logos make the slide busy and add nothing. |
+
+### Layout rules
+- **Headline says why customers pick you**, not "Competition" (see [section 2](#2-insight-headlines-8-before-and-after-examples)).
+- **You in the first column**, lightly shaded. Others in plain style.
+- **Words, not only ticks:** "Yes", "Partly", "No" or the real price. Colour alone fails for colour-blind readers and printed copies.
+- **3 to 5 alternatives and 4 to 6 points.** More than that goes to the appendix.
+- **One "why we win" line** under the table, with proof (a pilot result, a price).
+- **2x2 chart:** plain words at both ends of each axis, every option placed from facts, no "better" arrows.
+- **Footnote** at the bottom (10 to 12 pt): "Competitor facts from public websites, checked [date]."
+
+### 3 before and after examples
+Made-up company Tidepost (a booking app for small boat tour operators). [Competitor A] is a placeholder. Fill the [brackets] with real facts you checked.
+
+**Example 1: "We have no competitors"**
+
+Before:
+```
+COMPETITION
+We have no direct competitors.
+Tidepost is the first booking app for boat tours!
+```
+What is wrong: operators already take bookings somehow, so there is always an alternative. "First" was never checked. An investor will find competitors in one search and then doubt the rest of the deck.
+
+After:
+
+**HEADLINE: Most small operators still book by phone. Tidepost gives them online booking without a marketplace commission.**
+
+| | **Tidepost** | Phone + spreadsheet | General booking software | Big tour marketplaces |
+|---|---|---|---|---|
+| Customers book and pay at any hour | Yes | No | Yes | Yes |
+| Setup for a 1 to 3 boat business | [X] minutes | None needed | [X] hours | [X] days |
+| Monthly price | €[X] | €0 | €[X] | €0 |
+| Commission per booking | None | None | None | [X]% |
+| Seats per boat and weather cancellations | Yes | By hand | Partly | Partly |
+
+```
+Why we win: online booking at any hour, built for boat tours, flat monthly price.
+Source: competitor websites and price pages, checked [date]; Tidepost pilot, [month year].
+```
+
+**Example 2: a 2x2 chart bent so you win**
+
+Before:
+```
+COMPETITION
+[2x2 chart]
+Up axis: "Innovation"   Right axis: "Ease of use"
+Tidepost alone in the top right. Every other option bunched in the bottom left.
+```
+What is wrong: both axes are opinions, so the chart can say anything. Nobody believes a chart where you win on everything and others lose on everything. No source and no date.
+
+After:
+```
+HEADLINE: Tidepost gives small operators online booking at any hour, without a marketplace commission
+
+[2x2 chart]
+Left to right: "Book by phone or email"  ...  "Book and pay online, any hour"
+Bottom to top: "Commission on each booking"  ...  "Flat monthly price, no commission"
+
+Top right:     Tidepost, General booking software
+Top left:      Phone + spreadsheet
+Bottom right:  Big tour marketplaces
+
+Note under the chart: general booking software is also top right, but it is not built
+for boat tours (no seats per boat, no weather cancellations).
+Source: public websites and price pages, checked [date].
+```
+Sharing a corner and explaining the difference is more believable than sitting alone.
+
+**Example 3: a table where you tick every box**
+
+Before:
+```
+COMPETITION            Tidepost   Competitor A   Competitor B
+TideSync calendar         ✓            ✗              ✗
+Smart AI booking          ✓            ✗              ✗
+Beautiful design          ✓            ✗              ✗
+Best support              ✓            ✗              ✗
+```
+What is wrong: the points are Tidepost's own feature names and opinions. Competitors lose every row, which no investor believes. Green and red ticks only, no date, no source.
+
+After:
+
+**HEADLINE: Built for small boat tours at a flat price, while marketplaces stay useful for finding new customers**
+
+| | **Tidepost** | [Competitor A] | Big tour marketplaces |
+|---|---|---|---|
+| Book and pay online at any hour | Yes | Yes | Yes |
+| Seats per boat and weather cancellations | Yes | Partly (seats only) | No |
+| Brings in new customers | No (your own website and social pages) | No | Yes, a large audience |
+| Monthly price, 1 boat | €[X] | €[X] | €0 |
+| Commission per booking | None | [X]% | [X]% |
+
+```
+Where others win: marketplaces bring new customers, so many operators will keep a
+marketplace listing and use Tidepost for direct bookings.
+Source: competitor websites, checked [date].
+Speaker notes: IF ASKED "Why can't [Competitor A] copy this?": [one-line honest answer]
+```
+Showing one row where others win makes every other row more believable.
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Insert the table | Insert > **Table**, drag to pick columns and rows | Insert > **Table**, pick columns and rows |
+| Shade your column | Select its cells > Table Design > **Shading** | Select its cells > **Fill color** (paint bucket) on the toolbar |
+| Centre the text in cells | Select cells > Layout > **Center** and **Center Vertically** | Select cells > Format > Align & indent > **Center**, then **Middle** |
+| Draw the 2x2 axes | Insert > Shapes > **Line**, hold Shift while you drag so it stays straight | Insert > Line > **Line**, hold Shift while you drag |
+| Place each option | Insert > Shapes > **Oval** (hold Shift for a circle), add a text box next to it | Insert > Shape > Shapes > **Oval** (hold Shift), add a text box next to it |
+| Add a tick symbol (optional) | Insert > **Symbol** | Insert > **Special characters** |
+| Add the source line | Insert > Text Box at the bottom, 10 to 12 pt | Insert > Text box at the bottom, 10 to 12 pt |
+
+**Tip:** keep a competitor sheet with each fact, the page where you found it and the date you checked. Check it again before you send the deck (see [section 5](#5-before-you-send-your-deck-15-point-checklist)).
+
+### Fill-in template (copy this)
+```
+HEADLINE: [who you serve] get [main benefit] without [main cost or pain of the alternatives]
+
+FORMAT: table [ ]   2x2 chart [ ]
+
+ALTERNATIVES (3 to 5): [you] | [how they do it today] | [general tool] | [big platform] | [direct competitor]
+POINTS (4 to 6, from interviews): [point 1] | [point 2] | [point 3] | [point 4]
+MARKS: Yes / Partly / No / real price, never ticks alone
+WHERE OTHERS WIN: [one honest line]
+WHY WE WIN: [one line] + proof: [pilot result, price, or test]
+
+SOURCE: competitor websites checked [date]; our data from [source], [month year]
+SPEAKER NOTES: IF ASKED "Why can't [biggest competitor] copy this?": [one-line answer]
+```
+
+### Quick checklist (copy this)
+```
+[ ] "Do nothing" or "do it by hand" is on the slide if most customers do that today
+[ ] 3 to 5 real alternatives, each checked by me, with the date
+[ ] 4 to 6 points that buyers choose on, taken from interviews
+[ ] No own feature names, opinions or "AI-powered" as comparison points
+[ ] Marks in words or prices, not colour ticks alone
+[ ] At least one place where another option wins, said honestly
+[ ] No "no competitors", "only", "first" or "best" without a checked, dated fact
+[ ] No put-downs of competitors, no competitor logos
+[ ] 2x2 axes are facts buyers care about, labelled at both ends
+[ ] "Why we win" line with proof under the table or chart
+[ ] Footnote with sources and the date checked
+[ ] Headline says why customers pick us, not "Competition"
+```
+
+### Common mistakes
+- **"No competitors."** There is always an alternative, even if it is a phone and a notebook.
+- **Leaving out the big names.** Investors know them. Leaving them out looks like you do not.
+- **Comparing on your own features.** If only you can have a tick, the row proves nothing.
+- **A 2x2 with opinion axes.** "Innovation" and "quality" can put anyone in the top right.
+- **Old facts.** Competitors change prices and features. Date every fact and check it again before you send.
+- **Put-downs.** "Clunky" or "outdated" sounds defensive. Let the facts speak.
+- **No "why we win".** The table shows the market. One line with proof shows why you win in it.
+
+A clear, honest competition slide helps investors trust the rest of your deck. It does not guarantee a meeting or an investment.
 
 ---
 
