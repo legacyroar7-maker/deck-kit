@@ -22,8 +22,9 @@ Examples use a made-up demo company, **Tidepost** (a booking app for small boat 
 15. [Agenda and section divider slides: when to use them and 5 layout rules](#15-agenda-and-section-divider-slides-when-to-use-them-and-5-layout-rules)
 16. [Traction slide: which proof to show at each stage and how to label it](#16-traction-slide-which-proof-to-show-at-each-stage-and-how-to-label-it)
 17. [Competition slide: table or 2x2 chart, and how to compare honestly](#17-competition-slide-table-or-2x2-chart-and-how-to-compare-honestly)
+18. [Ask slide and closing slide: how much, what for, and what the last slide shows](#18-ask-slide-and-closing-slide-how-much-what-for-and-what-the-last-slide-shows)
 
-More guides are coming soon: an ask slide and a business model slide.
+More guides are coming soon: a business model slide and a slide headline checker.
 
 ---
 
@@ -42,7 +43,7 @@ Investors see a lot of decks and spend only a few minutes on each one. This orde
 | 7 | **Business model** | How do you make money? | Price, who pays and how often. Cost to win a customer and what one customer is worth, if you know them. |
 | 8 | **Competition** | Who else solves this, and why will you win? | A simple table or a 2x2 chart. Name real options, including "they use a spreadsheet" or "they do nothing". See [section 17](#17-competition-slide-table-or-2x2-chart-and-how-to-compare-honestly). |
 | 9 | **Team** | Why are you the right people? | Founders with the one fact that matters for each, plus key hires or advisors. |
-| 10 | **The ask** | What do you want, and what will it get done? | The amount you are raising, what it pays for (3 or 4 parts) and the milestone it gets you to. |
+| 10 | **The ask** | What do you want, and what will it get done? | The amount you are raising, what it pays for (3 or 4 parts) and the milestone it gets you to. See [section 18](#18-ask-slide-and-closing-slide-how-much-what-for-and-what-the-last-slide-shows). |
 
 **Tip:** if traction is your strongest point, move it up to slide 3 or 4. Lead with your best proof.
 
@@ -2182,6 +2183,224 @@ SPEAKER NOTES: IF ASKED "Why can't [biggest competitor] copy this?": [one-line a
 - **No "why we win".** The table shows the market. One line with proof shows why you win in it.
 
 A clear, honest competition slide helps investors trust the rest of your deck. It does not guarantee a meeting or an investment.
+
+---
+
+## 18. Ask slide and closing slide: how much, what for, and what the last slide shows
+
+The ask slide answers three questions: **how much are you raising, what will the money pay for, and what will it get done?** The closing slide answers one more: **what should people remember, and what happens next?**
+
+The rule: **one amount, split into 3 or 4 uses that add up to 100%, tied to 2 or 3 milestones with a date. Then a last slide that repeats the ask and stays on screen while people ask questions.**
+
+The ask is usually slide 10 (see [section 1](#1-the-10-slide-investor-deck-outline)). Its numbers must match your numbers slide ([section 10](#10-pitch-deck-numbers-slide-which-4-to-6-numbers-to-show-and-how-to-label-them)), market slide ([section 14](#14-market-size-slide-tam-sam-and-som-in-plain-words)) and financial plan.
+
+All Tidepost numbers below are made up for the demo. Use your own.
+
+### Step 1: work out the amount
+Start from your plan, not from a round number you like.
+
+| Line | What to put in | Tidepost demo |
+|---|---|---|
+| **Monthly spend** | Team, tools, marketing and other costs per month, from your plan | €40,000 a month |
+| **Months of runway** | How long the money must last. Many founders plan 18 to 24 months, so there is time to hit the milestones and raise again. | 20 months |
+| **Spend for the period** | Monthly spend x months | €40,000 x 20 = €800,000 |
+| **Buffer** | Extra for delays or a slow month | €100,000 |
+| **The ask** | Spend + buffer | **€900,000** |
+
+- **One number, not a range.** "€700,000 to €1,000,000" makes people think of the lower number.
+- **Name the round** (pre-seed, seed) and the type (for example SAFE or shares) only if you have decided it.
+- **Leave valuation off the slide.** Talk about terms in the meeting.
+- **Say what is already in**, if anything: "€[X] committed from [type of investor]". Only if it is signed.
+
+### Step 2: split it into 3 or 4 uses
+Each use says **what the money buys**, not a department name alone.
+
+| Use | Share | Amount | What it buys (Tidepost demo) |
+|---|---|---|---|
+| Product and engineering | 45% | €405,000 | 2 engineers, weather cancellation and payments features |
+| Sales and operator onboarding | 30% | €270,000 | 1 salesperson, 1 onboarding person for new regions |
+| Marketing | 15% | €135,000 | Trade fairs and online ads aimed at tour operators |
+| Operations and buffer | 10% | €90,000 | Tools, legal, accounting, and room for delays |
+| **Total** | **100%** | **€900,000** | |
+
+Check: the shares add up to 100% and the amounts add up to the ask. No "Other" line bigger than 10%.
+
+### Step 3: tie the money to 2 or 3 milestones
+A milestone is **a number, a thing and a date**. Pick the ones that will matter for your next round.
+
+| Weak milestone | Strong milestone |
+|---|---|
+| "Grow the business" | "400 paying operators by month 18 (60 today)" |
+| "Expand to new markets" | "Live in 2 new coastal regions by month 12" |
+| "Reach profitability soon" | "€40,000 monthly revenue by month 20, enough to cover our monthly spend" |
+
+Write the runway line under the milestones: **"This takes us to [month year], [X] months of runway."**
+
+### Step 4: the closing slide
+The last slide often stays on screen for the whole question time. Do not waste it on "Thank you" or "Questions?" alone.
+
+| Put on it | Why |
+|---|---|
+| Company name and the one line from your title slide | People remember who you are |
+| The ask in one line: amount + top milestone | It stays in view while they ask questions |
+| 2 or 3 reasons to believe (one short line each) | Your strongest proof, repeated |
+| Your name, email and website | So they can reach you after the meeting |
+| (Optional) "Thank you" in small text | Polite, but not the main message |
+
+For a deck people read alone (sent by email), the closing slide is the last thing they see. Add the one next step you want: "Reply to book a 20-minute call."
+
+### Layout rules
+- **Headline says the ask and what it gets done**, not "The Ask" or "Funding" (see [section 2](#2-insight-headlines-8-before-and-after-examples)).
+- **The amount is the biggest number on the slide.** One currency, written in full or with a clear "k" or "M".
+- **Use of funds as a table or one 100% bar**, not a pie with many slices. 3 or 4 parts, each with % and amount.
+- **Milestones in time order**, left to right or top to bottom, each with a number and a month.
+- **Same numbers everywhere:** the ask, the plan, the numbers slide and the speaker notes.
+- **Closing slide stays clean:** large company name, one ask line, 2 or 3 proof lines, contact in 14 to 18 pt.
+
+### 3 before and after examples
+Made-up company Tidepost (a booking app for small boat tour operators). All numbers are made up.
+
+**Example 1: a vague ask**
+
+Before:
+```
+THE ASK
+We are raising €500k to €1M to scale the business and accelerate growth.
+```
+What is wrong: a range, no uses, no milestones, no date. "Scale" and "accelerate growth" could mean anything. Investors cannot tell what success looks like.
+
+After:
+```
+HEADLINE: €900,000 takes Tidepost to 400 paying operators and 2 new regions in 20 months
+
+Use of funds:  Product 45% (€405k) | Sales and onboarding 30% (€270k) |
+               Marketing 15% (€135k) | Operations and buffer 10% (€90k)
+
+Milestones:    Month 12: live in 2 new coastal regions
+               Month 18: 400 paying operators (60 today)
+               Month 20: €40,000 monthly revenue
+
+Runway: 20 months. Seed round, SAFE.
+```
+
+**Example 2: a use of funds pie with too many slices**
+
+Before:
+```
+USE OF FUNDS
+[Pie chart with 8 slices]
+R&D 22% | Hiring 18% | Growth 15% | Marketing 12% | Sales 10% |
+Brand 5% | Partnerships 3% | Other 15%
+```
+What is wrong: 8 slices are hard to compare. "Hiring" overlaps with every other line. "Growth", "Marketing" and "Brand" mean the same thing to a reader. "Other" at 15% looks like nobody planned it. No amounts, so nobody can check the maths.
+
+After:
+
+**HEADLINE: 75% of the round goes to the product and the people who bring operators on board**
+
+| Use | Share | Amount | What it buys |
+|---|---|---|---|
+| Product and engineering | 45% | €405,000 | 2 engineers, weather cancellations, payments |
+| Sales and operator onboarding | 30% | €270,000 | 1 salesperson, 1 onboarding person |
+| Marketing | 15% | €135,000 | Trade fairs, ads aimed at tour operators |
+| Operations and buffer | 10% | €90,000 | Tools, legal, accounting, delays |
+| **Total** | **100%** | **€900,000** | |
+
+**Example 3: a closing slide that says nothing**
+
+Before:
+```
+THANK YOU!
+Any questions?
+[large stock photo of a boat at sunset]
+```
+What is wrong: this slide may stay on screen for 15 minutes of questions, and it reminds nobody of the ask, the proof or how to get in touch.
+
+After:
+```
+TIDEPOST
+Online booking for small boat tour operators
+
+Raising €900,000 to reach 400 paying operators in 18 months
+
+- 60 operators paying today, [X]% still active after 6 months
+- No commission on bookings, flat monthly price
+- Founders ran boat tours for [X] years
+
+[Founder name] | [email] | [website]
+```
+The [X] facts are placeholders: only write proof you can show (see [section 16](#16-traction-slide-which-proof-to-show-at-each-stage-and-how-to-label-it)).
+
+### How to build it
+| Task | PowerPoint | Google Slides |
+|---|---|---|
+| Use of funds table | Insert > **Table**, 4 columns and one row per use + total | Insert > **Table**, 4 columns and one row per use + total |
+| One 100% bar instead | Insert > **Chart** > Bar > **100% Stacked Bar**, one series per use | Insert > Chart > **Bar**, then open source in Sheets > Chart editor > Chart type **100% stacked bar chart** |
+| Milestone timeline | Insert > **SmartArt** > Process > **Basic Timeline** | Insert > **Diagram** > **Timeline** |
+| Keep the closing slide up at the end | File > Options > Advanced > Slide Show, untick **End with black slide** | Do not click past the last slide while presenting |
+| Check that shares add to 100% | Do the maths in your plan sheet, then copy the numbers in | Link the chart to the sheet so the numbers stay the same |
+
+**Tip:** keep the ask, the split and the milestones in one sheet next to your financial plan. Change it there first, then update the slide and the speaker notes. Run [section 5](#5-before-you-send-your-deck-15-point-checklist) before you send.
+
+### Fill-in template (copy this)
+```
+ASK SLIDE
+HEADLINE: [amount] takes [company] to [top milestone] in [X] months
+
+THE ASK:       [amount], [round, if decided], [type, if decided]
+ALREADY IN:    [amount signed, or leave out]
+
+USE OF FUNDS (adds up to 100%):
+  [use 1]: [%] ([amount]): [what it buys]
+  [use 2]: [%] ([amount]): [what it buys]
+  [use 3]: [%] ([amount]): [what it buys]
+  [use 4, optional]: [%] ([amount]): [what it buys]
+
+MILESTONES (number + thing + date):
+  [month]: [milestone 1]
+  [month]: [milestone 2]
+  [month]: [milestone 3, optional]
+
+RUNWAY: takes us to [month year], [X] months
+
+CLOSING SLIDE
+[Company name]
+[one line: what you do and for whom]
+[ask in one line: amount + top milestone]
+- [proof 1]
+- [proof 2]
+- [proof 3, optional]
+[name] | [email] | [website]
+```
+
+### Quick checklist (copy this)
+```
+[ ] One amount, not a range
+[ ] The amount comes from monthly spend x months + a buffer
+[ ] 3 or 4 uses, each with %, amount and what it buys
+[ ] Shares add up to 100% and amounts add up to the ask
+[ ] No "Other" line bigger than 10%
+[ ] 2 or 3 milestones, each with a number and a date
+[ ] Runway line: how many months and until when
+[ ] Valuation left off the slide
+[ ] "Already committed" only if signed
+[ ] Same numbers as the plan, numbers slide and speaker notes
+[ ] Headline says the amount and what it gets done
+[ ] Closing slide: name, one line, the ask, 2 or 3 proof lines, contact
+[ ] Closing slide stays on screen during questions
+```
+
+### Common mistakes
+- **A range instead of one number.** People hear the lowest number.
+- **Department names with no detail.** "Marketing 30%" says nothing. Say what it buys.
+- **A pie with 8 slices.** Use 3 or 4 parts in a table or one bar.
+- **Milestones with no number or date.** "Grow fast" cannot be checked later.
+- **Money that does not last.** If the runway ends before the milestones, the plan does not work.
+- **Numbers that do not match.** The ask says 20 months, the plan says 14. Investors notice.
+- **"Thank you, questions?" as the last slide.** It hides your ask while people decide.
+- **Forgetting contact details.** A forwarded deck needs a way to reach you.
+
+A clear ask and a useful closing slide help investors understand what you need and what it gets done. They do not guarantee a meeting or an investment.
 
 ---
 
